@@ -1,5 +1,5 @@
 # Improved YOLO-JDE
-Improved YOLO-JDE: Joint Person Detection and Posture Recognition for UAV Search and Rescue Urgency Assessment
+Task-decoupled joint person detection and embedding-based posture recognition for UAV search and rescue
 
 
 # Dataset

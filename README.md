@@ -3,9 +3,9 @@ Paper Title: "Task-decoupled joint person detection and embedding-based posture 
 
 
 # Dataset
-Click [here](https://ieee-dataport.org/documents/search-and-rescue-image-dataset-person-detection-sard) to download the SARD dataset. Please refer [here](https://github.com/HaoqianSong/ImYOLO-JDE/tree/main/data/SARD/labels) for information on how the SAED dataset is partitioned.
+Click [here](https://ieee-dataport.org/documents/search-and-rescue-image-dataset-person-detection-sard) to download the SARD dataset. Please refer [here](https://github.com/HaoqianSong/ImYOLO-JDE/tree/main/data/SARD/labels) for details on the training, validation, and test splits.
 
-Click [here](https://surbhi-31.github.io/Aeriform-in-action/) to download the Aeriform in-action dataset. Please refer [here](https://github.com/HaoqianSong/ImYOLO-JDE/tree/main/data/AeriformIn-action/labels) for information on how the Aeriform in-action dataset is partitioned.
+Click [here](https://surbhi-31.github.io/Aeriform-in-action/) to download the Aeriform in-action dataset. Please refer [here](https://github.com/HaoqianSong/ImYOLO-JDE/tree/main/data/AeriformIn-action/labels) for details on the training, validation, and test splits.
 
 # Install Dependencies
 ```
